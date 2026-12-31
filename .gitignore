@@ -8,3 +8,21 @@ data/bronze/
 data/silver/
 data/gold/
 *.duckdb
+
+# SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated Parquet files
+*.parquet
+
+# Temporary and log files
+*.tmp
+*.log
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
